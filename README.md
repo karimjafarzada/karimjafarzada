@@ -4,8 +4,8 @@
 
 <p align="center">
   <!-- TODO: replace YOUR-LINKEDIN and YOUR-EMAIL with your real ones -->
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR-EMAIL"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/karim-jafar-zada-a21780270/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
+  <a href="mailto:kerimcafarzade@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Baku,_Azerbaijan-0d1117?style=for-the-badge&logo=googlemaps&logoColor=ff7b72" alt="Baku, Azerbaijan" />
 </p>
 

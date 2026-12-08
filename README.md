@@ -62,7 +62,7 @@ goal:      grow into IT management
 
 -->
 
-> My pinned repositories are just below ↓
+<!--> My pinned repositories are just below ↓
 
 ### `$ tail -f experience.log`
 

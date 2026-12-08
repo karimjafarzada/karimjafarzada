@@ -52,7 +52,7 @@ goal:      grow into IT management
 <!-- Edit the list above: delete any badge for a tool you don't really use, and add new ones by copying a line
      and changing the name + logo (logo names: https://simpleicons.org). -->
 
-### `$ ls ~/projects`
+<!-- ### `$ ls ~/projects`
 
 <!-- TODO: pin your best 4–6 repos on your profile, then list 2–4 of them here. Copy a row and edit it.
 
